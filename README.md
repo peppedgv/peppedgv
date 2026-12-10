@@ -22,3 +22,7 @@ I bridge the gap between deep operational business knowledge and modern data sta
 
 Co-Founder of Pizzindex: Developing an innovative, data-driven platform focused on pizza pricing analytics and market trends.
 Developing advanced Data & AI projects, focusing on machine learning applications and data-driven optimization.
+
+### 📂 Portfolio Projects
+
+* **[A Musical Portrait from Spotify Data](https://github.com/peppedgv/spotify-musical-portrait)** — Data analysis of a personal Spotify library (71 unique tracks, 6 playlists): genre mix, most present artists, duration patterns and audio features (energy, danceability, mood), with reproducible Python code, charts and a full HTML report. Key findings: Italian rap/pop-rap 45%, electronic 20%, Daft Punk the most present artist.
