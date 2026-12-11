@@ -26,3 +26,4 @@ Developing advanced Data & AI projects, focusing on machine learning application
 ### 📂 Portfolio Projects
 
 * **[A Musical Portrait from Spotify Data](https://github.com/peppedgv/spotify-musical-portrait)** — Data analysis of a personal Spotify library (71 unique tracks, 6 playlists): genre mix, most present artists, duration patterns and audio features (energy, danceability, mood), with reproducible Python code, charts and a full HTML report. Key findings: Italian rap/pop-rap 45%, electronic 20%, Daft Punk the most present artist.
+* **[Late Deliveries Cost Stars — E-commerce BI Dashboard](https://github.com/peppedgv/ecommerce-bi-dashboard)** — Interactive BI dashboard on ~96k real e-commerce orders: how delivery delays hit customer reviews (4.29/5 on-time vs 2.27/5 late) and revenue, with an advanced SQL layer (CTEs, window functions, RFM segmentation), working filters and an operational recommendation.
